@@ -1,0 +1,1 @@
+"""GlowDesk Makeup Academy Management."""

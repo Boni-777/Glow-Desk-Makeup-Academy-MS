@@ -1,0 +1,7 @@
+[project]
+name = "glowdesk"
+version = "1.0.0"
+description = "Bilingual makeup academy management system"
+requires-python = ">=3.10"
+dependencies = []
+license = { file = "LICENSE" }
